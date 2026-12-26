@@ -36,7 +36,7 @@ Question-answering API that cites its source for every answer and refuses when r
 
 ### ClinicFlow AI: clinic demand and waiting-time forecasting
 End-to-end pipeline from data validation to a dashboard. Gradient boosting cut forecast error (MAE) by 30% for demand and 20% for waiting time against a seasonal baseline (synthetic data). Uses time-based splits with a leakage test, quantile ranges, alerts and drift monitoring.
-`Python` `scikit-learn` `pandas` `FastAPI` · [Code](https://github.com/MooketsiKosa/clinicflowai)
+`Python` `scikit-learn` `pandas` `FastAPI` · [Code](https://github.com/MooketsiKosa/clinicflow-ai)
 
 ### Job Radar: daily job matching
 Finds new junior developer and AI jobs every morning, scores them against my CV and sends a ranked digest to Telegram. Runs on GitHub Actions with 15 automated tests, and falls back to a rule-based scorer if the AI service fails.
